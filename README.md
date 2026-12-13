@@ -1,6 +1,6 @@
 # SoldrinAI RAG Chatbot
 
-**Live demo: [soldrinai.com/rag-search](https://www.soldrinai.com/rag-search/)** · Part of [SoldrinAI](https://www.soldrinai.com/products/rag-chatbot)
+**Live demo: [soldrinai.com/rag-search](https://www.soldrinai.com/rag-search/)** · Part of [Yaohan Fernandes' portfolio (SoldrinAI)](https://www.soldrinai.com/projects/rag-chatbot)
 
 Upload a document and chat with it. Retrieval runs on a small serverless API; the language model runs **privately in the visitor's browser**, so there is no GPU bill and no chat history on a server.
 
